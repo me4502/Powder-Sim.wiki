@@ -1,6 +1,8 @@
 ## Contributors:
 
 ---------------------------------------------------------------------------
+Here is a list of all the people who have made Powder-Sim possible!
+
 
 ### [Original]
 Stanislaw K Skowronek<br />

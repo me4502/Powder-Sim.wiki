@@ -1,6 +1,7 @@
 ## Controls:
 
 ---------------------------------------------------------------------------
+Here are all of the key commands and hotkeys for Powder-Sim
 
 **Caps Lock**   - Specific Element Erase<br />
 **Insert**      - Replace mode<br />
