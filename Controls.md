@@ -1,5 +1,3 @@
-## Controls:
-
 ---------------------------------------------------------------------------
 Here are all of the key commands and hotkeys for Powder-Sim
 
