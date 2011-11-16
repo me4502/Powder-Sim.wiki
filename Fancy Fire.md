@@ -6,3 +6,4 @@ to burn different colours using the new graphics system.
 
 **NITR** Burns green<br />
 **ALCO** Burns White<br />
+**COAL** Burns a deep red<br />
