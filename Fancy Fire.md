@@ -2,7 +2,7 @@
 Fancy Fire is a feature that has been added to Powder-Sim, It allows elements
 to burn different colours using the new graphics system.
 
-### Reactions:
+## Reactions:
 
 **NITR** Burns green<br />
 **ALCO** Burns White<br />
