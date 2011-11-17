@@ -40,4 +40,5 @@ Here are all of the key commands and hotkeys for Powder-Sim
 **Ctrl + R** 		            - Rotate selected area counterclockwise<br />
 **Ctrl + Left**             - Alt	Select subject for Specific Element erase<br />
 **Ctrl + =** 		            - Reset Electricity<br />
+
 ---------------------------------------------------------------------------
