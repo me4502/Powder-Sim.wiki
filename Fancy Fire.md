@@ -8,3 +8,4 @@ to burn different colours using the new graphics system.
 **ALCO** Burns White<br />
 **COAL** Burns a deep red<br />
 **FRAN** Burns blue<br />
+---------------------------------------------------------------------------
